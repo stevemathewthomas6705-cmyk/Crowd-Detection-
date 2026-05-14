@@ -1,0 +1,8 @@
+opencv-python==4.9.0.80
+ultralytics==8.3.0
+pillow==10.3.0
+playsound==1.2.2
+customtkinter==5.2.2
+torch
+torchvision
+numpy==1.26.4
